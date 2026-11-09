@@ -58,6 +58,9 @@ https://redek-dp.github.io/streaming/m3u/serv/live/cnn.m3u8?#/TV Soul
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-logo="https://i.imgur.com/LdtrAp5.png" group-title="News",TV Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8?#/TV Record News
 
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-logo="https://i.imgur.com/LdtrAp5.png" group-title="News",TV Record News
+https://www.youtube.com/@SBTNews/live?#/TV Record News
+
 #EXTINF:-1 tvg-id="awtv.br" tvg-logo="https://i.imgur.com/sVj4QYw.png" group-title="General",TV Awtv
 https://awtv.nuvemplay.live/hls/stream.m3u8?#/TV Awtv
 
