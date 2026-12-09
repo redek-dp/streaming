@@ -50,7 +50,7 @@ https://tv03.zas.media:1936/rftv/rftv/playlist.m3u8?#/TV Rede Familia
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/chunklist.m3u8?#/TV Rede Brasil PA
 
 #EXTINF:-1 tvg-id="Radio.DecomStudio.br" tvg-logo="https://i.imgur.com/w1EgMgf.png" group-title="radio",Radio DecomStudio
-https://cloud.cdnseguro.com:2443/,.mp3?#/Radio DecomStudio
+https://decomstreaming.onrender.com/stream.php/,.mp3?#/Radio DecomStudio
 
 #EXTINF:-1 tvg-id="TVSoul.br" tvg-logo="https://i.imgur.com/UeRmF2P.png" group-title="General",TV Soul
 https://redek-dp.github.io/streaming/m3u/serv/live/cnn.m3u8?#/TV Soul
@@ -377,6 +377,9 @@ https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8?#/TV Series
 
 #EXTINF:-1 tvg-id="TVTudoBH.br" tvg-logo="https://i.imgur.com/5SKSkUQ.png" group-title="Shop",TV Tudo BH
 https://tv02.zas.media:1936/tvtudo/tvtudo/playlist.m3u8?#/TV Tudo BH
+
+#EXTINF:-1 tvg-id="Radio.DecomStudio.br1" tvg-logo="https://i.imgur.com/w1EgMgf.png" group-title="radio",Radio DecomStudio
+https://cloud.cdnseguro.com:2443/,.mp3?#/Radio DecomStudio
 
 #EXTINF:-1 tvg-id="UnisulTV.br" tvg-logo="https://i.imgur.com/N0TvAFz.png" group-title="Culture",TV Unisul
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?#/TV Unisul
