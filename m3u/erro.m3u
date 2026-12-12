@@ -187,76 +187,85 @@ http://offthesun.net:80/live/Q95xJg/7gkKXe/169522.m3u8
 #EXTINF:-1 tvg-id="globo-verdes-mares-cariri" tvg-name="Globo Verdes Mares Cariri" tvg-logo="https://i.imgur.com/dvCLvZn.png" group-title="TV Aberta",Globo Verdes Mares Cariri
 http://offthesun.net:80/live/Q95xJg/7gkKXe/162743.m3u8
 
-#EXTINF:-1 tvg-id="kuriakos-tv" tvg-name="Kuriakos TV" tvg-logo="https://i.ytimg.com/vi/faYHxPA11R0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBGTWirpODAQcqc5AmbOlEzdY9PeQ" group-title="TV Aberta",Kuriakos TV
-https://w1.manasat.com/ktv/smil:ktv.smil/chunklist_w1156723298_b3048000_sleng.m3u8
-#EXTINF:-1 tvg-id="playtv" tvg-name="PlayTV" tvg-logo="https://i.imgur.com/Ikrj3lk.png" group-title="TV Aberta",PlayTV
+#EXTINF:-1 tvg-id="playtv" tvg-name="PlayTV" tvg-logo="https://i.imgur.com/gQtxI5O.png" group-title="TV Aberta",PlayTV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-id="minha-feyezhfve2-tvplaytv" tvg-name="TV playtv" tvg-logo="https://i.imgur.com/gQtxI5O.png" group-title="Minhas listas",TV playtv
+https://isaocorp.cloudecast.com/playtv/tracks-v1/index.fmp4.m3u8?#/TV playtv
+
 #EXTINF:-1 tvg-id="rai-italia" tvg-name="RAI Italia" tvg-logo="https://pixcdn.cfd/stella/img/Lty4PU/logo.png" group-title="TV Aberta",RAI Italia
 https://live.lixe.net/hls/g3/Rai%20italia%20TV/index.m3u8
 #EXTINF:-1 tvg-id="rbi-tv" tvg-name="RBI TV" tvg-logo="https://pixcdn.cfd/stella/img/saJVKE/logo.png" group-title="TV Aberta",RBI TV
 https://live.lixe.net/hls/g3/RBI%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record" tvg-name="Record" tvg-logo="https://mondrian.claro.com.br/channels/inverse/record-tv.png" group-title="TV Aberta",Record
+
+#EXTINF:-1 tvg-id="record" tvg-name="Record" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record
 https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-#EXTINF:-1 tvg-id="record-ba-itapoan" tvg-name="Record BA Itapoan" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record BA Itapoan
+#EXTINF:-1 tvg-id="record-ba-itapoan" tvg-name="Record BA Itapoan" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record BA Itapoan
 https://live.lixe.net/hls/g3/RECORD%20BAHIA%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-bauru" tvg-name="Record Bauru" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Bauru
+#EXTINF:-1 tvg-id="record-bauru" tvg-name="Record Bauru" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Bauru
 http://offthesun.net:80/live/Q95xJg/7gkKXe/351571.m3u8
-#EXTINF:-1 tvg-id="record-belem" tvg-name="Record Belém" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Belém
+#EXTINF:-1 tvg-id="record-belem" tvg-name="Record Belém" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Belém
 http://offthesun.net:80/live/Q95xJg/7gkKXe/162768.m3u8
-#EXTINF:-1 tvg-id="record-cabralia" tvg-name="Record Cabralia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Cabralia
+#EXTINF:-1 tvg-id="record-cabralia" tvg-name="Record Cabralia" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Cabralia
 http://offthesun.net:80/live/Q95xJg/7gkKXe/147669.m3u8
-#EXTINF:-1 tvg-id="record-campinas" tvg-name="Record Campinas" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Campinas
+#EXTINF:-1 tvg-id="record-campinas" tvg-name="Record Campinas" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Campinas
 https://live.lixe.net/hls/g3/Record%20Campinas%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-campos-dos-goytacazes" tvg-name="Record Campos Dos Goytacazes" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Campos Dos Goytacazes
+#EXTINF:-1 tvg-id="record-campos-dos-goytacazes" tvg-name="Record Campos Dos Goytacazes" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Campos Dos Goytacazes
 http://offthesun.net:80/live/Q95xJg/7gkKXe/351574.m3u8
-#EXTINF:-1 tvg-id="record-curitiba" tvg-name="Record Curitiba" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Curitiba
+#EXTINF:-1 tvg-id="record-curitiba" tvg-name="Record Curitiba" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Curitiba
 https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-df" tvg-name="Record DF" tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="TV Aberta",Record DF
+#EXTINF:-1 tvg-id="record-df" tvg-name="Record DF" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record DF
 https://net11.sattvgo.com.br/RECORD_DF/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-id="record-es" tvg-name="Record ES" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record ES
+#EXTINF:-1 tvg-id="record-es" tvg-name="Record ES" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record ES
 http://offthesun.net:80/live/Q95xJg/7gkKXe/351589.m3u8
-#EXTINF:-1 tvg-id="record-florianopolis" tvg-name="Record Florianópolis" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Florianópolis
+#EXTINF:-1 tvg-id="record-florianopolis" tvg-name="Record Florianópolis" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Florianópolis
 http://offthesun.net:80/live/Q95xJg/7gkKXe/351577.m3u8
-#EXTINF:-1 tvg-id="record-go" tvg-name="Record GO" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record GO
+#EXTINF:-1 tvg-id="record-go" tvg-name="Record GO" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record GO
 https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/8a89c11b558c56d3ff2c8d8b6a1a9342/error.txt
-#EXTINF:-1 tvg-id="record-interior-sp" tvg-name="Record Interior SP" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Interior SP
+#EXTINF:-1 tvg-id="record-interior-sp" tvg-name="Record Interior SP" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Interior SP
 http://offthesun.net:80/live/Q95xJg/7gkKXe/162669.m3u8
-#EXTINF:-1 tvg-id="record-litoral-vale-do-parnaiba" tvg-name="Record Litoral Vale do Parnaíba" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Litoral Vale do Parnaíba
+#EXTINF:-1 tvg-id="record-litoral-vale-do-parnaiba" tvg-name="Record Litoral Vale do Parnaíba" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Litoral Vale do Parnaíba
 https://live.lixe.net/hls/g3/Record%20Litoral%20e%20Vale%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-manaus" tvg-name="Record Manaus" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Manaus
+#EXTINF:-1 tvg-id="record-manaus" tvg-name="Record Manaus" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Manaus
 https://live.lixe.net/hls/g3/RECORD%20MANAUS%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-mg" tvg-name="Record MG" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record MG
+#EXTINF:-1 tvg-id="record-mg" tvg-name="Record MG" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record MG
 https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/66d3773d41131f020de833ce91debc7b/error.txt
-#EXTINF:-1 tvg-id="record-paranaiba-de-uberlandia" tvg-name="Record Paranaíba de Uberlândia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Paranaíba de Uberlândia
+#EXTINF:-1 tvg-id="record-paranaiba-de-uberlandia" tvg-name="Record Paranaíba de Uberlândia" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Paranaíba de Uberlândia
 http://offthesun.net:80/live/Q95xJg/7gkKXe/247611.m3u8
-#EXTINF:-1 tvg-id="record-recife" tvg-name="Record Recife" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Recife
+#EXTINF:-1 tvg-id="record-recife" tvg-name="Record Recife" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Recife
 https://live.lixe.net/hls/g3/TV%20Guararapes%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-ribeirao-preto" tvg-name="Record Ribeirão Preto" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Ribeirão Preto
+#EXTINF:-1 tvg-id="record-ribeirao-preto" tvg-name="Record Ribeirão Preto" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Ribeirão Preto
 http://offthesun.net:80/live/Q95xJg/7gkKXe/351585.m3u8
-#EXTINF:-1 tvg-id="record-rio-preto" tvg-name="Record Rio Preto" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Rio Preto
+#EXTINF:-1 tvg-id="record-rio-preto" tvg-name="Record Rio Preto" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Rio Preto
 http://offthesun.net:80/live/Q95xJg/7gkKXe/83678.m3u8
-#EXTINF:-1 tvg-id="record-rj" tvg-name="Record RJ" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record RJ
+#EXTINF:-1 tvg-id="record-rj" tvg-name="Record RJ" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record RJ
 https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/c2ded3a874cce89e4cee8d0654915c85/error.txt
-#EXTINF:-1 tvg-id="record-rs" tvg-name="Record RS" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record RS
+#EXTINF:-1 tvg-id="record-rs" tvg-name="Record RS" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record RS
 https://live.lixe.net/hls/g3/Record%20TV%20RS%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-santos-e-vale" tvg-name="Record Santos e Vale" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Santos e Vale
+#EXTINF:-1 tvg-id="record-santos-e-vale" tvg-name="Record Santos e Vale" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record Santos e Vale
 http://offthesun.net:80/live/Q95xJg/7gkKXe/351588.m3u8
-#EXTINF:-1 tvg-id="record-sic-tv-rondonia" tvg-name="Record SIC TV Rondônia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record SIC TV Rondônia
+#EXTINF:-1 tvg-id="record-sic-tv-rondonia" tvg-name="Record SIC TV Rondônia" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record SIC TV Rondônia
 http://offthesun.net:80/live/Q95xJg/7gkKXe/162763.m3u8
-#EXTINF:-1 tvg-id="record-sp" tvg-name="Record SP" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP
+#EXTINF:-1 tvg-id="record-sp" tvg-name="Record SP" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record SP
 https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-#EXTINF:-1 tvg-id="record-tv-atalaia" tvg-name="Record TV Atalaia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record TV Atalaia
+#EXTINF:-1 tvg-id="record-tv-atalaia" tvg-name="Record TV Atalaia" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record TV Atalaia
 https://live.lixe.net/hls/g3/Record%20TV%20Atalaia%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-tv-cidade-ceara" tvg-name="Record TV Cidade Ceará" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record TV Cidade Ceará
+#EXTINF:-1 tvg-id="record-tv-cidade-ceara" tvg-name="Record TV Cidade Ceará" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record TV Cidade Ceará
 https://live.lixe.net/hls/g3/Record%20TV%20Cidade%20Fortaleza%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-id="record-tv-mt" tvg-name="Record TV MT" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record TV MT
+#EXTINF:-1 tvg-id="record-tv-mt" tvg-name="Record TV MT" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record TV MT
 http://offthesun.net:80/live/Q95xJg/7gkKXe/83804.m3u8
-#EXTINF:-1 tvg-id="record-tv-tropical-rn" tvg-name="Record TV Tropical RN" tvg-logo="https://pixcdn.cfd/stella/img/SSMf2e/logo.png" group-title="TV Aberta",Record TV Tropical RN
+#EXTINF:-1 tvg-id="record-tv-tropical-rn" tvg-name="Record TV Tropical RN" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="TV Aberta",Record TV Tropical RN
 https://live.lixe.net/hls/g3/TV%20TROPICAL%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-id="rede-brasil" tvg-name="Rede Brasil" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="TV Aberta",Rede Brasil
+
+#EXTINF:-1 tvg-id="minha-feyezhfve2-tvredebrasil" tvg-name="TV Rede Brasil" tvg-logo="https://i.imgur.com/QC8SC4e.png" group-title="Minhas listas",TV Rede Brasil
+https://redek-dp.github.io/streaming/m3u/serv/live/redebrasil.m3u8?#/TV Rede Brasil
+#EXTINF:-1 tvg-id="minha-feyezhfve2-tvredebrasilpa" tvg-name="TV Rede Brasil PA" tvg-logo="https://i.imgur.com/QC8SC4e.png" group-title="Minhas listas",TV Rede Brasil PA
+https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/chunklist.m3u8?#/TV Rede Brasil PA
+#EXTINF:-1 tvg-id="rede-brasil" tvg-name="Rede Brasil" tvg-logo="https://i.imgur.com/QC8SC4e.png" group-title="TV Aberta",Rede Brasil
 https://grupoa.satlabscloud.com.br/REDE_BRASIL_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
+
 #EXTINF:-1 tvg-id="rede-familia" tvg-name="Rede Família" tvg-logo="https://pixcdn.cfd/stella/img/fB5W58/logo.png" group-title="TV Aberta",Rede Família
 https://live.lixe.net/hls/g3/REDE%20FAMILIA%20TV/index.m3u8
+
 #EXTINF:-1 tvg-id="rede-minas" tvg-name="Rede Minas" tvg-logo="https://pixcdn.cfd/stella/img/hLpVvR/logo.png" group-title="TV Aberta",Rede Minas
 https://live.lixe.net/hls/g3/REDE%20MINAS%20TV/index.m3u8
 #EXTINF:-1 tvg-id="rede-vida" tvg-name="Rede Vida" tvg-logo="https://img.faz-o-eli.online/redevida.png" group-title="TV Aberta",Rede Vida
@@ -973,18 +982,14 @@ https://jukin-peopleareawesome-2-br.samsung.wurl.tv/playlist.m3u8?#/TV People Ar
 https://video04.logicahost.com.br/petloverstv/petloverstv/chunklist.m3u8?#/TV PetLovers
 #EXTINF:-1 tvg-id="minha-feyezhfve2-tvplan" tvg-name="TV PLAN" tvg-logo="https://i.imgur.com/xmKE4nB.png" group-title="Minhas listas",TV PLAN
 https://live.cdn.upx.com/723b/myStream.sdp/chunklist_w1271257940.m3u8?867be4bf049218c587185d6370c83e6d#/TV PLAN
-#EXTINF:-1 tvg-id="minha-feyezhfve2-tvplaytv" tvg-name="TV playtv" tvg-logo="https://i.imgur.com/gQtxI5O.png" group-title="Minhas listas",TV playtv
-https://isaocorp.cloudecast.com/playtv/tracks-v1/index.fmp4.m3u8?#/TV playtv
+
 #EXTINF:-1 tvg-id="minha-feyezhfve2-tvrbatv" tvg-name="TV RBATV" tvg-logo="https://i.imgur.com/ZWFxlU1.png" group-title="Minhas listas",TV RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8?#/TV RBATV
 #EXTINF:-1 tvg-id="minha-feyezhfve2-tvrecord" tvg-name="TV Record" tvg-logo="https://i.imgur.com/BXGmf7C.png" group-title="Minhas listas",TV Record
 https://redek-dp.github.io/streaming/m3u/serv/live/record.m3u8?#/TV Record
 #EXTINF:-1 tvg-id="minha-feyezhfve2-tvrecordnews" tvg-name="TV Record News" tvg-logo="https://i.imgur.com/LdtrAp5.png" group-title="Minhas listas",TV Record News
 https://rnw-rn-tcl-roku-syndication.otteravision.com/rnw/rn/rnw_rn.m3u8?#/TV Record News
-#EXTINF:-1 tvg-id="minha-feyezhfve2-tvredebrasil" tvg-name="TV Rede Brasil" tvg-logo="https://i.imgur.com/QC8SC4e.png" group-title="Minhas listas",TV Rede Brasil
-https://redek-dp.github.io/streaming/m3u/serv/live/redebrasil.m3u8?#/TV Rede Brasil
-#EXTINF:-1 tvg-id="minha-feyezhfve2-tvredebrasilpa" tvg-name="TV Rede Brasil PA" tvg-logo="https://i.imgur.com/QC8SC4e.png" group-title="Minhas listas",TV Rede Brasil PA
-https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/chunklist.m3u8?#/TV Rede Brasil PA
+
 #EXTINF:-1 tvg-id="minha-feyezhfve2-tvredefamilia" tvg-name="TV Rede Familia" tvg-logo="https://i.imgur.com/piYtcKd.png" group-title="Minhas listas",TV Rede Familia
 https://tv03.zas.media:1936/rftv/rftv/playlist.m3u8?#/TV Rede Familia
 #EXTINF:-1 tvg-id="minha-feyezhfve2-tvredemaisfamilia" tvg-name="TV Rede Mais Familia" tvg-logo="https://i.imgur.com/UNYsbxs.png" group-title="Minhas listas",TV Rede Mais Familia
